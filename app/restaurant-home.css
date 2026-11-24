@@ -272,3 +272,5 @@
 @media (prefers-reduced-motion: reduce) {
   .restaurant-home *, .restaurant-home *::before, .restaurant-home *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+.rh-footer-legal { display: flex; gap: 1rem; }

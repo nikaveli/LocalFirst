@@ -38,6 +38,18 @@ export const seoPages = {
       "See what local businesses offer through LocalFirst video visits in Denver and Aurora. Help customers feel confident taking the next step. Contact Nicholas.",
     type: "CollectionPage",
   },
+  "/privacy": {
+    title: "Privacy Policy | LocalFirst",
+    description:
+      "How LocalFirst handles information: no tracking on this site, and exactly what the Google Business Profile tool accesses, stores, and never does with a client's Google data.",
+    type: "WebPage",
+  },
+  "/terms": {
+    title: "Terms of Service | LocalFirst",
+    description:
+      "The terms for LocalFirst photography, video, Google Business Profile management, and website work in Denver and Aurora, Colorado.",
+    type: "WebPage",
+  },
   "/google-business-profile-resources": {
     title: "Google Business Profile Guides by Industry | LocalFirst",
     description:

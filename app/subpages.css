@@ -1099,3 +1099,53 @@
 
 /* Keep small orange labels readable on the raised About surface. */
 .lf-about-credentials .lf-sub-eyebrow { color: #ff9547; }
+
+/* Legal pages. Plain reading column: these are meant to be read, not scanned. */
+.lf-legal {
+  max-width: 46rem;
+  font-size: .95rem;
+  line-height: 1.75;
+}
+
+.lf-legal h2 {
+  margin: 2.75rem 0 .75rem;
+  font-size: 1.35rem;
+}
+
+.lf-legal h3 {
+  margin: 1.85rem 0 .5rem;
+  font-size: 1.02rem;
+  letter-spacing: .01em;
+}
+
+.lf-legal h2:first-child {
+  margin-top: 0;
+}
+
+.lf-legal p {
+  margin: 0 0 1rem;
+}
+
+.lf-legal ul {
+  margin: 0 0 1rem;
+  padding-left: 1.15rem;
+}
+
+.lf-legal li {
+  margin-bottom: .4rem;
+}
+
+.lf-legal a {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+.lf-legal code {
+  font-size: .85em;
+  overflow-wrap: anywhere;
+}
+
+.lf-legal__date {
+  opacity: .72;
+  font-size: .8rem;
+}

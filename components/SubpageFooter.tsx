@@ -12,7 +12,7 @@ export default function SubpageFooter() {
       </nav>
       <div className="rh-footer-contact"><a href="tel:+13035240591" data-underline-link="">303-524-0591</a><a href="mailto:nick.molina@icloud.com" data-underline-link="">nick.molina@icloud.com</a><span>Denver / Aurora · Colorado</span></div>
     </div>
-    <div className="rh-shell rh-footer-bottom"><span>© {new Date().getFullYear()} LocalFirst</span><span>Restaurant photography · Video · Google Business Profiles</span></div>
+    <div className="rh-shell rh-footer-bottom"><span>© {new Date().getFullYear()} LocalFirst</span><span className="rh-footer-legal"><Link href="/privacy" data-underline-link="">Privacy</Link><Link href="/terms" data-underline-link="">Terms</Link></span><span>Restaurant photography · Video · Google Business Profiles</span></div>
     <RestaurantMotion />
   </footer>;
 }
