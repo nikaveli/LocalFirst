@@ -128,7 +128,7 @@
 .rh-monthly-heading { max-width: 620px; margin-bottom: 2rem; }
 .rh-monthly-heading > p { font-size: .93rem; }
 .rh-pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; align-items: stretch; }
-.rh-pricing-grid--monthly { grid-template-columns: repeat(2, 1fr); }
+.rh-pricing-grid--monthly { grid-template-columns: repeat(3, 1fr); }
 .rh-price-card { padding: clamp(1.5rem, 2.4vw, 2.7rem); border: 1px solid #2c2c2c50; display: flex; flex-direction: column; }
 .rh-price-card--featured { background: var(--rh-ink); color: var(--rh-paper); }
 .restaurant-home .rh-price-card .rh-eyebrow { min-height: 2.2rem; font-size: .62rem; margin-bottom: 1.2rem; }

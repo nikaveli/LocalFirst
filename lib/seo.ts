@@ -11,7 +11,7 @@ export const seoPages = {
   "/google-business-profile-visual-refresh": {
     title: "Google Business Profile Photos Denver & Aurora | LocalFirst",
     description:
-      "Refresh your Google Business Profile with on-site business photos and short videos in Denver and Aurora. Show customers what you offer. Talk to Nick today.",
+      "Refresh your Google Business Profile with on-site photos of your business in Denver and Aurora. 20 edited photos from a 2-hour visit. Talk to Nick today.",
     type: "WebPage",
   },
   "/": {
@@ -29,7 +29,7 @@ export const seoPages = {
   "/contact": {
     title: "Contact LocalFirst | Denver Photography & Profile Updates",
     description:
-      "Call or text Nicholas about the $255 Holiday Special for a Google Business Profile Visual Refresh in Denver and Aurora. Fresh on-site photos for your business.",
+      "Call or text Nicholas about the $199 Visual Refresh for your Google Business Profile in Denver and Aurora. Fresh on-site photos for your business.",
     type: "ContactPage",
   },
   "/first-impressions": {
@@ -182,15 +182,15 @@ export function pageSchema(path: SeoPath) {
         "@type": "Service",
         "@id": `${siteUrl}/#service-google-business-profile`,
         name: "Google Business Profile Visual Refresh",
-        serviceType: "On-site business photography, short-form video, and Google Business Profile visual update",
+        serviceType: "On-site business photography for Google Business Profile",
         provider: { "@id": `${siteUrl}/#organization` },
         areaServed: ["Denver, Colorado", "Aurora, Colorado"],
         offers: {
           "@type": "Offer",
-          price: "255",
+          price: "199",
           priceCurrency: "USD",
           url,
-          description: "Holiday Special · One-time Google Business Profile Visual Refresh",
+          description: "One-time Google Business Profile Visual Refresh — 20 edited photos of your business",
         },
       },
       breadcrumb: {
