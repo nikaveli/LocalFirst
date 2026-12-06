@@ -109,6 +109,15 @@ export default function Home() {
               <ul>{offer.items.map(item => <li key={item}><Check size={16} aria-hidden="true" /><span>{item}</span></li>)}</ul>
               <a className="rh-price-link" href={`sms:+13035240591?&body=${encodeURIComponent(offer.message)}`}>{offer.cta}<ArrowUpRight size={18} aria-hidden="true" /></a>
             </article>)}</div>
+            <div className="rh-holiday" data-rh-reveal>
+              <div className="rh-holiday-tag"><span>2027 Holiday Special</span><span>Limited</span></div>
+              <div className="rh-holiday-body">
+                <p className="rh-holiday-price"><span>$</span>1,000 <em>for the year.</em></p>
+                <p className="rh-holiday-copy"><strong>12 months of Profile Management. Two months free.</strong> Plus the $525 Product &amp; Menu Item shoot, included.</p>
+                <p className="rh-holiday-fine">First shoot booked in your first 30 days · Limited spots</p>
+                <a className="rh-price-link" href={`sms:+13035240591?&body=${encodeURIComponent("I'm interested in the $1,000 holiday special — 12 months of profile management.")}`}>Ask about the holiday special<ArrowUpRight size={18} aria-hidden="true" /></a>
+              </div>
+            </div>
           </section>
           <section id="training" className="rh-training" aria-labelledby="training-title">
             <div className="rh-training-intro">

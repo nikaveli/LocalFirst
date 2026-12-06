@@ -129,6 +129,22 @@
 .rh-monthly-heading > p { font-size: .93rem; }
 .rh-pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; align-items: stretch; }
 .rh-pricing-grid--monthly { grid-template-columns: repeat(3, 1fr); }
+.rh-holiday { display: flex; gap: 0; margin-top: 1rem; border: 2px solid var(--rh-orange); }
+.rh-holiday-tag { background: var(--rh-orange); color: #fff; flex: none; width: 10rem; display: flex; flex-direction: column; justify-content: center; gap: .6rem; padding: 1.4rem 1.2rem; }
+.rh-holiday-tag > span:first-child { font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; line-height: 1.2; }
+.rh-holiday-tag > span:last-child { font-size: .6rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; border-top: 1px solid #ffffff8c; padding-top: .6rem; }
+.rh-holiday-body { flex: 1; padding: clamp(1.4rem, 2.2vw, 2.2rem); }
+.restaurant-home .rh-holiday-price { font-family: var(--font-localfirst-display), Georgia, serif; font-size: clamp(2.6rem, 4.4vw, 4rem); line-height: 1; letter-spacing: -.04em; color: var(--rh-orange); }
+.restaurant-home .rh-holiday-price > span { font-size: .45em; vertical-align: top; padding-right: .1rem; }
+.restaurant-home .rh-holiday-price > em { font-style: normal; color: var(--rh-ink); font-size: .46em; letter-spacing: -.02em; padding-left: .4rem; }
+.restaurant-home .rh-holiday-copy { font-size: .93rem; line-height: 1.4; margin-top: .7rem; max-width: 46ch; }
+.restaurant-home .rh-holiday-fine { font-size: .66rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin-top: .9rem; padding-top: .8rem; border-top: 1px solid #2c2c2c40; }
+.restaurant-home .rh-holiday .rh-price-link { margin-top: 1.1rem; }
+@media (max-width: 760px) {
+  .rh-holiday { flex-direction: column; }
+  .rh-holiday-tag { width: 100%; flex-direction: row; align-items: center; justify-content: space-between; gap: 1rem; padding: .9rem 1.1rem; }
+  .rh-holiday-tag > span:last-child { border-top: 0; border-left: 1px solid #ffffff8c; padding-top: 0; padding-left: 1rem; }
+}
 .rh-price-card { padding: clamp(1.5rem, 2.4vw, 2.7rem); border: 1px solid #2c2c2c50; display: flex; flex-direction: column; }
 .rh-price-card--featured { background: var(--rh-ink); color: var(--rh-paper); }
 .restaurant-home .rh-price-card .rh-eyebrow { min-height: 2.2rem; font-size: .62rem; margin-bottom: 1.2rem; }
