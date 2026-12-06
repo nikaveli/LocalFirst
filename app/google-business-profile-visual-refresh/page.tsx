@@ -50,7 +50,7 @@ export default function VisualRefreshPage() {
           <div className="lf-sub-shell lf-refresh-copy" data-rh-reveal>
             <p className="lf-sub-eyebrow">One-time visits &amp; monthly content</p>
             <h2 id="pricing-title">All your options. One place.</h2>
-            <p>Compare the Visual Refresh, Complete Profile Update, the dedicated Product &amp; Menu Item shoot, and monthly plans in our homepage pricing section.</p>
+            <p>Compare the Visual Refresh, Business Highlight Reels, the dedicated Product &amp; Menu Item shoot, and monthly plans in our homepage pricing section.</p>
             <div className="lf-sub-actions"><BubbleButton href="/#pricing">See all pricing</BubbleButton><Link href="/#monthly" className="lf-sub-button">Explore monthly plans →</Link></div>
           </div>
         </section>
