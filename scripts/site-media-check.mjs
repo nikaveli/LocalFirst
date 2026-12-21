@@ -32,7 +32,7 @@ try {
   await page.goto(base, { waitUntil: 'networkidle' });
   await page.waitForFunction(() => document.querySelector('.rh-hero video')?.currentTime > 0);
   const hero = page.locator('.rh-hero video');
-  assert.ok((await hero.getAttribute('src')).endsWith('/hero-mobile-v2.mp4'));
+  assert.ok((await hero.getAttribute('src')).endsWith('/hero-mobile-v3.mp4'));
   await page.getByRole('button', { name: 'Pause film', exact: true }).tap();
   assert.ok(await hero.evaluate(video => video.paused));
   await page.getByRole('button', { name: 'Play film', exact: true }).tap();

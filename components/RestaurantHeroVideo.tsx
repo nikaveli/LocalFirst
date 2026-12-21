@@ -21,7 +21,7 @@ export default function RestaurantHeroVideo() {
     let ready = false;
 
     const selectSource = () => {
-      const src = `${media}/hero-${portrait.matches ? "mobile" : "desktop"}-v2.mp4`;
+      const src = `${media}/hero-${portrait.matches ? "mobile-v3" : "desktop-v2"}.mp4`;
       if (element.getAttribute("src") !== src) {
         element.src = src;
         element.load();
@@ -72,7 +72,7 @@ export default function RestaurantHeroVideo() {
     if (element.paused) {
       manuallyPaused.current = false;
       if (!element.getAttribute("src")) {
-        element.src = `${media}/hero-${window.matchMedia("(max-width: 767px)").matches ? "mobile" : "desktop"}-v2.mp4`;
+        element.src = `${media}/hero-${window.matchMedia("(max-width: 767px)").matches ? "mobile-v3" : "desktop-v2"}.mp4`;
       }
       void element.play().catch(() => {});
     } else {
@@ -85,7 +85,7 @@ export default function RestaurantHeroVideo() {
     <>
       <div className="rh-hero-media" aria-hidden="true">
         <picture>
-          <source media="(max-width: 767px)" srcSet={`${media}/hero-mobile-540-v2.webp 540w, ${media}/hero-mobile-1080-v2.webp 1080w`} sizes="100vw" />
+          <source media="(max-width: 767px)" srcSet={`${media}/hero-mobile-540-v3.webp 540w, ${media}/hero-mobile-1080-v3.webp 1080w`} sizes="100vw" />
           <img src={`${media}/hero-desktop-1920-v2.webp`} srcSet={`${media}/hero-desktop-960-v2.webp 960w, ${media}/hero-desktop-1920-v2.webp 1920w`} sizes="100vw" alt="" width="1920" height="1080" fetchPriority="high" />
         </picture>
         <video ref={video} muted loop playsInline preload="none" onPlaying={() => setPlaying(true)} onPause={() => setPlaying(false)} />
