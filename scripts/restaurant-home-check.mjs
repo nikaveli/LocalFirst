@@ -22,7 +22,7 @@ try {
     const video = page.locator('.rh-hero video');
     await page.screenshot({ path: `${shots}/${name}-initial.png` });
     await page.waitForFunction(() => document.querySelector('.rh-hero video')?.getAttribute('src'), null, { timeout: 15000 });
-    assert.ok((await video.getAttribute('src')).includes(mobile ? 'hero-mobile-v2.mp4' : 'hero-desktop-v2.mp4'), 'Correct responsive video');
+    assert.ok((await video.getAttribute('src')).includes(mobile ? 'hero-mobile-v3.mp4' : 'hero-desktop-v2.mp4'), 'Correct responsive video');
     await page.waitForFunction(() => document.querySelector('.rh-hero video')?.currentTime > 0, null, { timeout: 30000 });
     const before = await video.evaluate(el => el.currentTime);
     await page.waitForTimeout(500);
