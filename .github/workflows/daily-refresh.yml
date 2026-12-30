@@ -1,10 +1,8 @@
-name: Daily refresh & redeploy
+name: Deploy (manual)
 
-# Preserve the production repository's existing deployment schedule.
-# Reviews in the rebuild are owner-supplied static content, not a live API feed.
+# Manual only. The daily 14:00 UTC schedule was removed on 2026-12-30 at the
+# owner's request; start a deploy with `gh workflow run daily-refresh.yml --ref main`.
 on:
-  schedule:
-    - cron: '0 14 * * *'
   workflow_dispatch: {}
 
 concurrency:
