@@ -31,8 +31,8 @@ export default function TermsPage() {
           <div className="lf-sub-shell lf-legal">
             <h2>The work</h2>
             <p>
-              LocalFirst offers on-site photography and video, Google Business Profile visual
-              refreshes and ongoing profile management, and website design and development. Prices
+              LocalFirst offers Google Business Profile management, on-site photography and
+              video, and website design and development. Prices
               and promotions shown on this site are quotes, not offers that bind either side until
               the scope, date, and price are agreed in writing.
             </p>

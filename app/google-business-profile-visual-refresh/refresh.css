@@ -34,6 +34,8 @@
 .lf-refresh-section { padding: clamp(3.5rem, 7vw, 6rem) 0; border-top: 1px solid rgb(255 255 255 / 12%); }
 .lf-refresh-section h2 { max-width: 50rem; margin: 0 0 2rem; font-family: var(--font-localfirst-display), Georgia, serif; font-size: clamp(2.6rem, 4.7vw, 4.3rem); line-height: 1.05; font-weight: 400; letter-spacing: -.03em; }
 .lf-refresh-includes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; }
+.lf-refresh-includes--four { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 2.5rem; }
+.lf-refresh-includes ul { margin: 0; padding-left: 1.1rem; color: var(--lf-concrete); font-size: 1.05rem; line-height: 1.7; }
 .lf-refresh-includes article > span { color: var(--lf-brick); font-weight: 700; }
 .lf-refresh-includes h3 { margin: 1rem 0 .75rem; font-size: 1.2rem; line-height: 1.4; }
 .lf-refresh-includes p, .lf-refresh-copy p { color: var(--lf-concrete); font-size: 1.05rem; line-height: 1.7; }

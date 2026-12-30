@@ -2,8 +2,7 @@
 export const pricingHref = "/#pricing";
 export const siteNavigation = [
   [pricingHref, "Pricing"],
-  ["/#monthly", "Monthly plans"],
-  ["/google-business-profile-visual-refresh", "Visual Refresh"],
+  ["/google-business-profile-visual-refresh", "What’s Included"],
   ["/first-impressions", "First Impressions"],
   ["/website-development", "Websites"],
   ["/google-business-profile-resources", "Google Profile Guides"],

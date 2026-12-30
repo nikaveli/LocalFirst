@@ -19,7 +19,7 @@ export default function ContactPage() {
             <p className="lf-sub-eyebrow">Contact</p>
             <h1>Contact LocalFirst <em>in Denver &amp; Aurora.</em></h1>
             <p>
-              Call or text Nick about photography, video, or monthly content for your business. Google Business Profile updates and website services are also available.
+              Call or text Nick about a year of complete Google Business Profile management, with a professional half-day photography and video shoot included at no additional cost. Website services are also available.
               Tell me what your business offers and what you want customers to see.
               Prefer email? The form below opens a draft you can review and send.
             </p>
@@ -50,7 +50,7 @@ export default function ContactPage() {
                 <p className="lf-sub-eyebrow">Hours</p>
                 <span>Monday – Saturday<br />8 AM – 7 PM Mountain Time</span>
               </div>
-              <blockquote>One visit. Fresh content. A stronger first impression.</blockquote>
+              <blockquote>You take care of your customers. I’ll help you attract more of them.</blockquote>
             </aside>
 
             <div className="lf-contact-form-wrap">

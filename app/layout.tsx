@@ -23,9 +23,9 @@ const instrumentSerif = Instrument_Serif({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "LocalFirst | Google Business Profile Visual Refresh",
+  title: "LocalFirst | Google Business Profile Management",
   description:
-    "Help people who are already searching find your business, trust it, and take the next step. On-site photos, video, and Google profile visual refreshes.",
+    "The customers you’re looking for are already looking for you. One year of complete Google Business Profile management, with a professional half-day photography and video shoot included.",
   authors: [{ name: "Nicholas Molina" }],
 };
 

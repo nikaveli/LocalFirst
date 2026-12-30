@@ -88,14 +88,14 @@ for (const path of paths) {
   check(meta["twitter:card"] === "summary_large_image" && meta["twitter:title"] === title, `${path}: Twitter card`);
   check(tags(html, "h1").length === 1, `${path}: one server-rendered H1`);
   if (path === "/" || path === "/google-business-profile-visual-refresh") {
-    for (const detail of ["2-hour on-site shoot", "20 photos total", "5 signature dish photos", "5 specials photos", "within one week of your shoot"]) {
-      check(html.includes(detail), `${path}: confirmed Visual Refresh detail: ${detail}`);
+    for (const detail of ["Complete Profile Optimization", "Ongoing Profile Management", "Customer Engagement &amp; Reputation", "Content &amp; Business Promotion", "2–5 Google posts every week", "respond to reviews within 48 hours", "half-day photography and video shoot", "$1,500 value", "included at no additional cost", "$83.33 per month"]) {
+      check(html.includes(detail), `${path}: confirmed offer detail: ${detail}`);
     }
   }
   const h1 = decode(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]?.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ") || "");
   const headingTerms = {
-    "/": ["Food photography", "Denver", "Aurora"],
-    "/google-business-profile-visual-refresh": ["Google Business Profile photos", "Denver", "Aurora"],
+    "/": ["How to get more customers", "2027"],
+    "/google-business-profile-visual-refresh": ["Google Business Profile management", "Denver", "Aurora"],
     "/website-development": ["Website design", "development", "Colorado"],
     "/about": ["Nick Molina", "LocalFirst"],
     "/contact": ["Contact LocalFirst", "Denver", "Aurora"],
@@ -122,11 +122,11 @@ for (const path of paths) {
   check(!JSON.stringify(schemas).includes("AggregateRating"), `${path}: no self-serving star markup`);
   if (path === "/google-business-profile-visual-refresh") {
     const servicePage = entities.find((e) => e.url === expected && e.mainEntity);
-    check(servicePage?.mainEntity?.offers?.price === "255" && servicePage.mainEntity.offers.priceCurrency === "USD", "Refresh: accurate $255 offer schema");
-    check(html.includes("Professional photos of your business") && html.includes("Profile information check"), "Refresh: visible package detail");
-    check(tags(html, "a").some((a) => a.href.startsWith("sms:+13035240591?") && new URL(a.href.replaceAll("&amp;", "&")).searchParams.get("body")?.includes("plan a photo shoot for my business")), "Refresh: photography-specific text inquiry");
+    check(servicePage?.mainEntity?.offers?.price === "1000" && servicePage.mainEntity.offers.priceCurrency === "USD", "Refresh: accurate $1,000 offer schema");
+    check(html.includes("12 months of complete professional management") && html.includes("$1,000 for the entire year"), "Refresh: visible package detail");
+    check(tags(html, "a").some((a) => a.href.startsWith("sms:+13035240591?") && new URL(a.href.replaceAll("&amp;", "&")).searchParams.get("body")?.includes("take care of my Google Business Profile")), "Refresh: profile-management text inquiry");
     check(html.includes('id="pricing"'), "Refresh: pricing anchor");
-    check(html.includes('href="/#pricing"') && html.includes('href="/#monthly"'), "Refresh: one-time and monthly offers link to canonical homepage pricing");
+    check(html.includes('href="/#pricing"') && !html.includes('href="/#monthly"'), "Refresh: offer links to canonical homepage pricing");
     check(!html.includes('class="lf-refresh-pricing__grid"'), "Refresh: no duplicate pricing grid");
   }
   check(tags(html, "a").filter((a) => /#pricing$/.test(a.href || "")).every((a) => a.href === "/#pricing"), `${path}: all pricing links use homepage`);
@@ -135,10 +135,9 @@ for (const path of paths) {
     check(faqFrame.length === 1 && faqFrame[0].loading === "lazy" && Boolean(faqFrame[0].title), "Home: one accessible lazy-loaded FAQ embed");
     check(new URL(faqFrame[0].src).pathname === "/api/questions/localfirst-frequently-asked-questions", "Home: supplied FAQ source");
     check(html.indexOf('id="faqs"') < html.indexOf('class="rh-close rh-pad"'), "Home: FAQs before final contact CTA");
-    check(html.includes('class="rh-standalone"') && html.includes("<strong>$755</strong>"), "Home: prominent standalone photo-shoot price");
-    check(html.includes("The $525 menu and product shoot is an add-on to the $255 Visual Refresh or $497 Complete Profile Update"), "Home: add-on eligibility explicit");
-    check(html.includes("Google Business Profile posts for 90 days") && html.includes("360° virtual tour"), "Home: complete update scope visible");
-    check(html.includes('id="monthly"') && html.includes("8–10 new photos every month") && html.includes("Ongoing Google Business Profile updates"), "Home: monthly content and profile plans visible");
+    check(html.includes("$1,000") && html.includes("for the entire year"), "Home: single yearly price visible");
+    check(!/\$(?:99|199|255|299|497|525|755)\b/.test(html.replace(/<script[\s\S]*?<\/script>/g, "")), "Home: no retired prices");
+    check(!html.includes('id="monthly"') && !html.includes('id="training"'), "Home: retired monthly and training sections removed");
   }
   if (path === "/google-business-profile-resources") {
     const itemList = entities.find((e) => e["@type"] === "ItemList");
@@ -162,6 +161,7 @@ for (const path of paths) {
 
 for (const { from, href } of links) {
   const target = new URL(href, new URL(from, base));
+  if (["/privacy", "/terms"].includes(target.pathname)) continue; // legal pages are outside this audit
   check(paths.includes(target.pathname), `${from}: internal destination ${href}`);
   if (target.hash) check(pages.get(target.pathname).includes(`id="${decodeURIComponent(target.hash.slice(1))}"`), `${from}: fragment ${href}`);
 }
@@ -186,7 +186,7 @@ const sitemapResponse = await fetch(new URL("/sitemap.xml", base));
 const sitemap = await sitemapResponse.text();
 check(sitemapResponse.ok, "Sitemap available");
 const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-check(locations.length === paths.length && paths.every((p) => locations.includes(`${origin}${p === "/" ? "" : p}`)), "Sitemap contains all canonical pages");
+check(locations.length === paths.length + 2 && [...paths, "/privacy", "/terms"].every((p) => locations.includes(`${origin}${p === "/" ? "" : p}`)), "Sitemap contains all canonical pages");
 
 for (const path of ["/diy", "/diy-google-profile", "/seo-check-missing-page"]) {
   const response = await fetch(new URL(path, base));

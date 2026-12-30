@@ -9,27 +9,27 @@ export const seoPages = {
     type: "WebPage",
   },
   "/google-business-profile-visual-refresh": {
-    title: "Google Business Profile Photos Denver & Aurora | LocalFirst",
+    title: "What’s Included: Google Business Profile Management, Denver",
     description:
-      "Refresh your Google Business Profile with on-site photos of your business in Denver and Aurora. 20 edited photos from a 2-hour visit. Talk to Nick today.",
+      "See what a year of Google Business Profile management includes: optimization, weekly Google posts, review replies, and a half-day photo and video shoot.",
     type: "WebPage",
   },
   "/": {
-    title: "Food Photography & Video in Denver & Aurora | LocalFirst",
+    title: "Google Business Profile Management Denver | LocalFirst",
     description:
-      "On-site food photography and video in Denver and Aurora. Show your dishes, drinks, and specials on your Google Business Profile. Plan a shoot with Nick today.",
+      "One year of complete Google Business Profile management for $1,000. A half-day photography and video shoot, a $1,500 value, is included at no additional cost.",
     type: "WebPage",
   },
   "/about": {
-    title: "About Nicholas Molina | LocalFirst Colorado Photography",
+    title: "About Nicholas Molina | LocalFirst Google Business Profiles",
     description:
-      "Meet Nicholas Molina, founder of LocalFirst. He helps Colorado businesses show customers what they offer through on-site photos, video, and profile updates.",
+      "Meet Nicholas Molina, founder of LocalFirst. He manages Google Business Profiles for Colorado businesses and photographs and films them on-site, in person.",
     type: "AboutPage",
   },
   "/contact": {
-    title: "Contact LocalFirst | Denver Photography & Profile Updates",
+    title: "Contact LocalFirst | Google Business Profile Management",
     description:
-      "Call or text Nicholas about the $199 Visual Refresh for your Google Business Profile in Denver and Aurora. Fresh on-site photos for your business.",
+      "Call or text Nicholas about a year of Google Business Profile management in Denver and Aurora, with a half-day professional photo and video shoot included.",
     type: "ContactPage",
   },
   "/first-impressions": {
@@ -66,7 +66,7 @@ export function pageMetadata(path: SeoPath): Metadata {
     url: `${siteUrl}${path === "/" ? "/media/restaurant-home/social.jpg" : path === "/website-development" ? "/media/website-portfolio/v1/localfirst-desktop.webp" : "/media/localfirst-poster.jpg"}`,
     width: path === "/" ? 1200 : path === "/website-development" ? 1280 : 1920,
     height: path === "/" ? 630 : path === "/website-development" ? 720 : 1080,
-    alt: path === "/" ? "Local restaurant food photography by Nick at LocalFirst" : path === "/website-development" ? "Custom website design by LocalFirst" : "LocalFirst on-site photography and Google Business Profile visual showcase",
+    alt: path === "/" ? "Local business photography by Nick at LocalFirst" : path === "/website-development" ? "Custom website design by LocalFirst" : "LocalFirst Google Business Profile management and on-site photography",
   }];
 
   return {
@@ -101,7 +101,7 @@ export const businessSchema = {
       telephone: "+1-303-524-0591",
       email: "nick.molina@icloud.com",
       founder: { "@type": "Person", name: "Nicholas Molina" },
-      description: "LocalFirst helps Colorado businesses improve what customers see on Google with on-site photos, video, and a Google Business Profile visual refresh.",
+      description: "LocalFirst manages Google Business Profiles for Colorado businesses: profile optimization, ongoing management, review replies, weekly Google posts, and a professional half-day photography and video shoot.",
       currenciesAccepted: "USD",
       paymentAccepted: "Cash, Credit Card",
       address: {
@@ -142,7 +142,7 @@ export const businessSchema = {
       ["photography", "On-site business photography"],
       ["video", "Business video"],
       ["360-imagery", "360 virtual tour imagery"],
-      ["google-business-profile", "Google Business Profile visual refresh"],
+      ["google-business-profile", "Google Business Profile management"],
     ].map(([slug, name]) => ({
       "@type": "Service",
       "@id": `${siteUrl}/#service-${slug}`,
@@ -181,23 +181,23 @@ export function pageSchema(path: SeoPath) {
       mainEntity: {
         "@type": "Service",
         "@id": `${siteUrl}/#service-google-business-profile`,
-        name: "Google Business Profile Visual Refresh",
-        serviceType: "On-site business photography for Google Business Profile",
+        name: "Google Business Profile Management",
+        serviceType: "Google Business Profile management with on-site photography and video",
         provider: { "@id": `${siteUrl}/#organization` },
         areaServed: ["Denver, Colorado", "Aurora, Colorado"],
         offers: {
           "@type": "Offer",
-          price: "199",
+          price: "1000",
           priceCurrency: "USD",
           url,
-          description: "One-time Google Business Profile Visual Refresh — 20 edited photos of your business",
+          description: "12 months of complete Google Business Profile management. A professional half-day photography and video shoot, a $1,500 value, is included at no additional cost.",
         },
       },
       breadcrumb: {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
-          { "@type": "ListItem", position: 2, name: "Visual Refresh", item: url },
+          { "@type": "ListItem", position: 2, name: "What’s Included", item: url },
         ],
       },
     } : {}),

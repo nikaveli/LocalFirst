@@ -63,11 +63,11 @@ export default function FirstImpressionsPage() {
           <div className="lf-sub-shell" data-motion-scene="right">
             <h2>Give customers a reason to <em>choose you.</em></h2>
             <p>
-              Let’s show people what your business is like today, with on-site photos,
-              short-form video, and a Google profile that reflects it.
+              One year of complete Google Business Profile management, with a professional
+              half-day photography and video shoot included at no additional cost.
             </p>
             <div className="lf-sub-actions">
-              <BubbleButton href="sms:+13035240591?&body=FIRST">Text Nick about a shoot</BubbleButton>
+              <BubbleButton href="sms:+13035240591?&body=FIRST">Text Nick about your profile</BubbleButton>
               <Link className="lf-sub-button" href="/#pricing">See pricing →</Link>
             </div>
           </div>

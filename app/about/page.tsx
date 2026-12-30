@@ -27,7 +27,7 @@ const credentials = [
   {
     eyebrow: "Approach",
     title: "On-site, Always",
-    copy: "I visit your business to create current photos and video that show customers what you offer and what to expect.",
+    copy: "I manage your profile myself and visit your business for a professional half-day photography and video shoot.",
   },
 ];
 
@@ -79,9 +79,10 @@ export default function AboutPage() {
               </p>
               <p className="lf-about-story__promise">Show customers the business that exists today.</p>
               <p>
-                I come directly to your business and create fresh professional photos and
-                video. I show your products, services, space, and the details people want
-                to see before they call, visit, book, or buy.
+                I manage your Google Business Profile for the entire year, and I come
+                directly to your business for a professional half-day photography and video
+                shoot. I showcase your business, products, services and the details that
+                make you unique.
               </p>
               <p>
                 I&apos;m a Level 7 Google Local Guide. Contributing photos, reviews, and local
@@ -131,20 +132,21 @@ export default function AboutPage() {
                 storefront, your space, and the work you do. That context helps me show
                 your business clearly in photos, video, and profile information.
               </p>
-              <p className="lf-about-colorado__line">One visit. Fresh content. A stronger first impression.</p>
+              <p className="lf-about-colorado__line">You take care of your customers. I’ll help you attract more of them.</p>
             </div>
           </div>
         </section>
 
         <section className="lf-sub-cta">
           <div className="lf-sub-shell" data-motion-scene="up">
-            <h2>Ready to refresh <em>what customers see?</em></h2>
+            <h2>Give them a reason <em>to choose you.</em></h2>
             <p>
-              Tell me what’s happening at your business. We’ll find the right fit:
-              a one-time shoot, a profile refresh, or fresh content every month.
+              You run your business. I’ll take care of your Google Business Profile for
+              the entire year, with a professional half-day photography and video shoot
+              included at no additional cost.
             </p>
             <div className="lf-sub-actions">
-              <BubbleButton href="sms:+13035240591?&body=FIRST">Text Nick about a shoot</BubbleButton>
+              <BubbleButton href="sms:+13035240591?&body=FIRST">Text Nick about your profile</BubbleButton>
               <Link className="lf-sub-button" href="/#pricing">See pricing →</Link>
             </div>
           </div>

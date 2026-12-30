@@ -129,6 +129,8 @@
 .rh-monthly-heading > p { font-size: .93rem; }
 .rh-pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; align-items: stretch; }
 .rh-pricing-grid--monthly { grid-template-columns: repeat(3, 1fr); }
+.rh-pricing-grid--included { grid-template-columns: repeat(2, 1fr); }
+.rh-pricing-grid--included .rh-price-card ul { margin-block: .4rem 0; }
 .rh-holiday { display: flex; gap: 0; margin-top: 1rem; border: 2px solid var(--rh-orange); }
 .rh-holiday-tag { background: var(--rh-orange); color: #fff; flex: none; width: 10rem; display: flex; flex-direction: column; justify-content: center; gap: .6rem; padding: 1.4rem 1.2rem; }
 .rh-holiday-tag > span:first-child { font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; line-height: 1.2; }

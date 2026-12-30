@@ -13,16 +13,12 @@ export const metadata = pageMetadata("/");
 const textNick = photographyInquiry;
 const postsEmbedUrl = "https://www.localmarketingmanager.com/api/local-posts/localfirst-local-posts-widget?objectFit=cover";
 const faqEmbedUrl = "https://www.localmarketingmanager.com/api/questions/localfirst-frequently-asked-questions?textColor=%23000000&backgroundColor=%23ffffff&showTitle=true&borderRadius=13px&visibility=showOnlyFirstExpanded&isTransparentBackgroundApplied=true";
-const trainingInquiry = `sms:+13035240591?&body=${encodeURIComponent("Hi Nick, I'm interested in the standalone Google Business Profile training at $497.")}`;
-const packages = [
-  { name: "Visual Refresh", price: "199", suffix: "one time", headline: "A fresh look for your restaurant.", items: ["2-hour on-site shoot", "20 edited photos of your space — exterior, interior, and atmosphere", "Delivery within one week of your shoot", "Limited time: 360° Street View tour included"], cta: "Ask about the Visual Refresh", message: "I'm interested in the $199 Visual Refresh" },
-  { name: "Business Highlight Reels", price: "497", suffix: "one time", headline: "Show them what it’s like to walk in.", items: ["Two short films, shot on-site in one visit", "The walkthrough — street, door, the room people sit in", "The highlight — your signature dish, drink, or the work itself", "Vertical and ready for Google, Instagram, and TikTok", "Delivery within one week of your shoot"], cta: "Plan a video shoot", message: "I'm interested in the $497 Business Highlight Reels" },
-  { name: "Product & Menu Item Photo Shoot", price: "525", suffix: "one time", headline: "Give your menu its own moment.", items: ["Up to a 4-hour on-site shoot", "Individual product, service, and menu-item photography", "Signature dishes, daily specials, drinks, and desserts", "A consistent set of current images", "Delivery within one week of your shoot"], cta: "Plan a menu shoot", message: "I'm interested in the $525 Product and Menu Item Photo Shoot" },
-];
-const monthlyPackages = [
-  { name: "Profile Management", price: "99", headline: "Your Google profile, handled.", items: ["Complete profile update and cleanup", "Review replies, written in your voice", "Weekly Google posts and updates", "Weekly photo and video uploads", "6-month commitment — pay monthly or prepay"], cta: "Ask about profile management", message: "I'm interested in Profile Management at $99/month" },
-  { name: "Monthly Content", price: "299", headline: "Keep something fresh on the menu.", items: ["8–10 new photos every month", "1 short video clip every month", "Showcase new dishes, drinks, and events"], cta: "Ask about monthly content", message: "I'm interested in Monthly Content at $299/month" },
-  { name: "Monthly Content + Profile Updates", price: "497", headline: "Fresh content. A current Google profile.", items: ["8–10 new photos every month", "1 short video clip every month", "Showcase new dishes, drinks, and events", "Ongoing Google Business Profile updates"], cta: "Ask about content + profile updates", message: "I'm interested in Monthly Content + Google Business Profile Updates at $497/month" },
+const offerInquiry = `sms:+13035240591?&body=${encodeURIComponent("Hi Nick, I'm interested in the year of Google Business Profile management for $1,000, with the half-day photography and video shoot included.")}`;
+const included = [
+  { name: "Complete Profile Optimization", items: ["Complete and optimize your business profile", "Business information and descriptions", "Service listings and descriptions", "Menu listings and descriptions", "Website and booking links", "Booking information"] },
+  { name: "Ongoing Profile Management", items: ["Monthly profile maintenance and updates", "Business hours management", "Holiday and special business hours", "Keep business information accurate and current"] },
+  { name: "Customer Engagement & Reputation", items: ["Monitor customer reviews", "Professionally respond to reviews within 48 hours", "Maintain an active, customer-focused presence"] },
+  { name: "Content & Business Promotion", items: ["2–5 Google posts every week", "Business announcements and updates", "Promotions and special offers", "Upcoming events", "Showcase products and services"] },
 ];
 
 export default function Home() {
@@ -35,13 +31,13 @@ export default function Home() {
         <RestaurantHeroVideo />
         <div className="rh-hero-shade" aria-hidden="true" />
         <div className="rh-hero-copy">
-          <p className="rh-eyebrow"><span className="rh-dot" /> For local restaurants · Denver &amp; Aurora</p>
-          <h1 id="hero-title">Food photography<br /><em>in Denver &amp; Aurora.</em></h1>
-          <p className="rh-hero-lede">People are searching. Show them why to choose you.</p>
-          <p className="rh-hero-detail">I photograph your dishes, drinks, and space, create short videos, and update your Google Business Profile—so people looking you up can see what makes your restaurant worth a visit.</p>
-          <div className="rh-actions"><BubbleButton href={textNick}>{photographyInquiryLabel}</BubbleButton><Link href="/#pricing" data-underline-link="">See photography packages <ArrowDown size={15} aria-hidden="true" /></Link></div>
+          <p className="rh-eyebrow"><span className="rh-dot" /> For local businesses · Denver &amp; Aurora</p>
+          <h1 id="hero-title">How to get more customers<br /><em>in 2027.</em></h1>
+          <p className="rh-hero-lede">The customers you’re looking for are already looking for you.</p>
+          <p className="rh-hero-detail">Every day, customers actively search Google for the products and services you offer. Many are ready to spend money. Are they choosing your business or your competition? Your Google Business Profile plays a critical role in that decision.</p>
+          <div className="rh-actions"><BubbleButton href={textNick}>{photographyInquiryLabel}</BubbleButton><Link href="/#pricing" data-underline-link="">See the solution <ArrowDown size={15} aria-hidden="true" /></Link></div>
         </div>
-        <div className="rh-hero-bottom"><span>Real food. Local restaurants. Shot by Nick.</span><a href="#reviews" aria-label="Scroll to reviews"><ArrowDown size={20} /></a></div>
+        <div className="rh-hero-bottom"><span>Google Business Profile management in Denver &amp; Aurora.</span><a href="#reviews" aria-label="Scroll to reviews"><ArrowDown size={20} /></a></div>
       </section>
 
       <section id="reviews" className="rh-reviews rh-pad" aria-labelledby="reviews-title">
@@ -56,91 +52,67 @@ export default function Home() {
 
       <section className="rh-google rh-pad" aria-labelledby="google-title">
         <div className="rh-shell">
-          <header className="rh-section-heading" data-rh-reveal><div><p className="rh-eyebrow">Your business changes. Your profile should, too.</p><h2 id="google-title">Your Google profile isn’t<br /><em>set-and-forget.</em></h2></div><p>Setting it up was a start. But does it show the restaurant you run today? Before someone visits, they may be checking your photos, menu, reviews, and hours on Google Search or Maps. Give them more than an old listing to go on.</p></header>
+          <header className="rh-section-heading" data-rh-reveal><div><p className="rh-eyebrow">The truth about your Google Business Profile</p><h2 id="google-title">Intent. Opportunity.<br /><em>Conversion.</em></h2></div><p>Three fundamental principles of local customer acquisition. They explain why you may be missing out on sales, and what to do about it.</p></header>
           <div className="rh-steps">{[
-            ["Show what you sell.", "Your signature dish. The drink people come back for. Help someone picture what they could order before they walk in."],
-            ["Show what’s happening.", "A seasonal menu, a new special, a patio opening. Don’t leave your latest reasons to visit out of the picture."],
-            ["Make the next step easy.", "Current hours, useful business details, and clear photos help people decide whether to call, get directions, or visit."],
+            ["01 Intent", "Customers are already actively searching for the products or services you offer. The demand already exists."],
+            ["02 Opportunity", "Your Google Business Profile puts your business in a position to be discovered, evaluated and considered."],
+            ["03 Conversion", "Give potential customers the confidence, trust and compelling reasons to choose your business over your competitors."],
           ].map(([title, copy]) => <article key={title} data-rh-reveal><h3>{title}</h3><p>{copy}</p></article>)}</div>
         </div>
       </section>
 
-      <ImageZoom id="work" name="tacos" alt="Tacos topped with herbs, onion, and sauce, photographed on-site by LocalFirst" eyebrow="Restaurant photography for your Google profile" title={<>They’re looking for a meal.<br /><em>Give them a reason to choose yours.</em></>} after={<>Before the first bite,<br />there’s a first impression.</>} copy="Can they see your signature dishes, your drinks, and what makes your restaurant different? Show people what you’re proud to serve while they’re deciding where to go." position="50% 58%" />
+      <ImageZoom id="work" name="tacos" alt="Tacos topped with herbs, onion, and sauce, photographed on-site by LocalFirst" eyebrow="The first impression" title={<>Being found isn’t enough.<br /><em>You need to be chosen.</em></>} after={<>The intent already exists.<br />The customers are ready to spend.</>} copy="Your photos, videos, reviews and business information shape customers’ first impressions. An outdated or underutilized profile can stand between your business and its next sale." position="50% 58%" />
 
       <section className="rh-gallery rh-pad" aria-labelledby="gallery-title">
         <div className="rh-shell">
-          <header className="rh-section-heading" data-rh-reveal><div><p className="rh-eyebrow">Restaurant photography &amp; video</p><h2 id="gallery-title">The food.<br /><em>The drinks. The reason to visit.</em></h2></div><p>A new special or a longtime favorite. A seasonal menu or a patio worth settling into. I create on-site photos and video for your Google profile, website, and social media—so what people see online reflects what you offer in person.</p></header>
+          <header className="rh-section-heading" data-rh-reveal><div><p className="rh-eyebrow">$1,500 value · Included at no additional cost</p><h2 id="gallery-title">Your business deserves<br /><em>to stand out.</em></h2></div><p>I’m including a professional half-day photography and video shoot to showcase your business, products, services and the details that make you unique. Give customers confidence and compelling reasons to choose you. <strong>A $1,500 value, included at no additional cost.</strong></p></header>
           <div className="rh-photo-grid">
             <figure className="rh-photo rh-photo--wide"><div className="rh-photo-mask" data-parallax="trigger" data-parallax-start="4" data-parallax-end="-4" data-parallax-disable="mobileLandscape"><div className="rh-photo-inner" data-parallax="target"><FoodPhoto name="burger" alt="Toasted burger with golden onion rings on red-and-white checkered paper" /></div></div><figcaption><span>The favorites</span><span>Worth coming back for</span></figcaption></figure>
             <figure className="rh-photo rh-photo--tall"><div className="rh-photo-mask" data-parallax="trigger" data-parallax-start="-4" data-parallax-end="4" data-parallax-disable="mobileLandscape"><div className="rh-photo-inner" data-parallax="target"><FoodPhoto name="steak" alt="Grilled steak with guacamole, lime, and fresh garnishes" position="50% 65%" /></div></div><figcaption><span>The details</span><span>Up close. On location.</span></figcaption></figure>
             <figure className="rh-photo rh-photo--small"><div className="rh-photo-mask" data-parallax="trigger" data-parallax-start="4" data-parallax-end="-4" data-parallax-disable="mobileLandscape"><div className="rh-photo-inner" data-parallax="target"><FoodPhoto name="dessert" alt="Layered dessert topped with cream and a strawberry" position="50% 74%" /></div></div><figcaption><span>The sweet finish</span><span>Save a little room</span></figcaption></figure>
             <figure className="rh-photo rh-photo--last"><div className="rh-photo-mask" data-parallax="trigger" data-parallax-start="-4" data-parallax-end="4" data-parallax-disable="mobileLandscape"><div className="rh-photo-inner" data-parallax="target"><FoodPhoto name="spread" alt="A plate of tacos, rice, beans, lime, and salsa photographed at a local restaurant" /></div></div><figcaption><span>The whole spread</span><span>Give them a reason to visit</span></figcaption></figure>
           </div>
-          <div className="rh-gallery-foot"><p>Real restaurants. Real visits.<br />Photography by Nick, not a stock library.</p><Link href="/first-impressions" data-underline-link="">Watch my local business visits <ArrowUpRight size={16} aria-hidden="true" /></Link></div>
+          <div className="rh-gallery-foot"><p>Real businesses. Real visits.<br />Photography by Nick, not a stock library.</p><Link href="/first-impressions" data-underline-link="">Watch my local business visits <ArrowUpRight size={16} aria-hidden="true" /></Link></div>
         </div>
       </section>
 
       <section id="how-it-works" className="rh-process rh-pad" aria-labelledby="process-title">
-        <div className="rh-shell"><header className="rh-section-heading" data-rh-reveal><div><p className="rh-eyebrow">You run the restaurant. I’ll bring the camera.</p><h2 id="process-title">From the kitchen<br /><em>to your customers.</em></h2></div><p>No agency handoff. You talk to the person who shows up and does the shooting.</p></header>
+        <div className="rh-shell"><header className="rh-section-heading" data-rh-reveal><div><p className="rh-eyebrow">The solution</p><h2 id="process-title">You run your business.<br /><em>I’ll take care of your Google Business Profile.</em></h2></div><p>One year. Complete management. One affordable price. You have a business to run. I’ll handle your profile for an entire year, keeping it accurate, active and professionally presented — so you can focus on your customers.</p></header>
           <div className="rh-steps">{[
-            ["01", "You tell me.", "What’s new? What’s a favorite? Tell me what you want people to see, and we’ll plan the visit around your restaurant."],
-            ["02", "I come to you.", "I photograph and film on-site: the dishes, the details, and the space that make your place yours."],
-            ["03", "Ready to share.", "I upload the finished visuals to your Google profile and send you the files for your website and social media."],
+            ["01", "Accurate.", "I complete and optimize your business profile, then keep your business information, hours, and holiday and special hours accurate and current every month."],
+            ["02", "Active.", "2–5 Google posts every week with announcements, promotions, special offers and upcoming events. I monitor your reviews and professionally respond within 48 hours."],
+            ["03", "Professionally presented.", "A professional half-day photography and video shoot of your business, products and services. A $1,500 value, included at no additional cost."],
           ].map(([number, title, copy]) => <article key={number} data-rh-reveal><span className="rh-step-number">{number}</span><h3>{title}</h3><p>{copy}</p></article>)}</div>
         </div>
       </section>
 
-      <ImageZoom id="signature" name="shrimp" alt="Close-up of seasoned shrimp over a colorful restaurant dish" eyebrow="Make the next visit start here" title={<>Your next customer<br /><em>hasn’t tasted it yet.</em></>} after={<>Let the photos<br />make the introduction.</>} copy="Fresh visuals for your Google profile, website, and social feed. One visit. Content you can put to work." dark />
+      <ImageZoom id="signature" name="shrimp" alt="Close-up of seasoned shrimp over a colorful restaurant dish" eyebrow="$1,500 value · Included at no additional cost" title={<>A professional half-day<br /><em>photography and video shoot.</em></>} after={<>You take care of your customers.<br />I’ll help you attract more of them.</>} copy="Included with your year of management at no additional cost. I showcase your business, products, services and the details that make you unique." dark />
 
       <section id="pricing" className="rh-pricing rh-pad" aria-labelledby="pricing-title">
-        <div className="rh-shell"><header className="rh-section-heading" data-rh-reveal><div><p className="rh-eyebrow">Clear pricing. On-site service.</p><h2 id="pricing-title">Choose your<br /><em>next step.</em></h2></div><p>Start with a one-time refresh or keep your restaurant looking current with fresh content every month.</p></header>
-          <h3 className="rh-pricing-group-title">One-time</h3>
-          <div className="rh-pricing-grid">{packages.map((offer, index) => <article className={`rh-price-card ${index === 1 ? "rh-price-card--featured" : ""}`} key={offer.name}>
-            <p className="rh-eyebrow">{offer.name}</p><h4>{offer.headline}</h4><p className="rh-price"><span>$</span>{offer.price}</p><p className="rh-price-term">{offer.suffix}</p>
-            <ul>{offer.items.map(item => <li key={item}><Check size={16} aria-hidden="true" /><span>{item}</span></li>)}</ul>
-            <a className="rh-price-link" href={`sms:+13035240591?&body=${encodeURIComponent(offer.message)}`}>{offer.cta}<ArrowUpRight size={18} aria-hidden="true" /></a>
+        <div className="rh-shell"><header className="rh-section-heading" data-rh-reveal><div><p className="rh-eyebrow">One year. Complete management. One affordable price.</p><h2 id="pricing-title">$1,000 for<br /><em>the entire year.</em></h2></div><p>Equivalent to just $83.33 per month. A professional half-day photography and video shoot, a $1,500 value, is included at no additional cost.</p></header>
+          <h3 className="rh-pricing-group-title">12 months of complete professional management</h3>
+          <div className="rh-pricing-grid rh-pricing-grid--included">{included.map((group, index) => <article className={`rh-price-card ${index === 3 ? "rh-price-card--featured" : ""}`} key={group.name}>
+            <p className="rh-eyebrow">{group.name}</p>
+            <ul>{group.items.map(item => <li key={item}><Check size={16} aria-hidden="true" /><span>{item}</span></li>)}</ul>
           </article>)}</div>
-          <p className="rh-pricing-note">The Visual Refresh covers your space — exterior, interior, and atmosphere. Products, services, and menu items are photographed in the $525 Product &amp; Menu Item shoot.</p>
+          <p className="rh-pricing-note">All applicable services are included, whether you run a restaurant, contracting business, barbershop, auto repair shop or retail business.</p>
+          <div className="rh-holiday" data-rh-reveal>
+            <div className="rh-holiday-tag"><span>Half-day photography &amp; video shoot</span><span>$1,500 value · Included</span></div>
+            <div className="rh-holiday-body">
+              <p className="rh-holiday-price"><span>$</span>1,000 <em>for the entire year.</em></p>
+              <p className="rh-holiday-copy"><strong>Your business deserves to stand out.</strong> I’m including a professional half-day photography and video shoot to showcase your business, products, services and the details that make you unique. <strong>A $1,500 value, included at no additional cost.</strong></p>
+              <p className="rh-holiday-fine">Equivalent to just $83.33 per month</p>
+              <a className="rh-price-link" href={offerInquiry}>Text Nick about your profile<ArrowUpRight size={18} aria-hidden="true" /></a>
+            </div>
+          </div>
           <Link href="/google-business-profile-visual-refresh#includes" data-underline-link="">See full service details <ArrowUpRight size={16} aria-hidden="true" /></Link>
-          <section id="monthly" className="rh-monthly" aria-labelledby="monthly-title">
-            <header className="rh-monthly-heading" data-rh-reveal><h3 id="monthly-title" className="rh-pricing-group-title">Monthly</h3><p>Your restaurant doesn’t stand still. Choose profile management on its own, fresh photos and video every month, or both.</p></header>
-            <div className="rh-pricing-grid rh-pricing-grid--monthly">{monthlyPackages.map((offer, index) => <article className={`rh-price-card ${index === 1 ? "rh-price-card--featured" : ""}`} key={offer.name}>
-              <p className="rh-eyebrow">{offer.name}</p><h4>{offer.headline}</h4><p className="rh-price"><span>$</span>{offer.price}</p><p className="rh-price-term">per month</p>
-              <ul>{offer.items.map(item => <li key={item}><Check size={16} aria-hidden="true" /><span>{item}</span></li>)}</ul>
-              <a className="rh-price-link" href={`sms:+13035240591?&body=${encodeURIComponent(offer.message)}`}>{offer.cta}<ArrowUpRight size={18} aria-hidden="true" /></a>
-            </article>)}</div>
-            <div className="rh-holiday" data-rh-reveal>
-              <div className="rh-holiday-tag"><span>2027 Holiday Special</span><span>Limited</span></div>
-              <div className="rh-holiday-body">
-                <p className="rh-holiday-price"><span>$</span>1,000 <em>for the year.</em></p>
-                <p className="rh-holiday-copy"><strong>12 months of Profile Management. Two months free.</strong> Plus the $525 Product &amp; Menu Item shoot, included.</p>
-                <p className="rh-holiday-fine">First shoot booked in your first 30 days · Limited spots</p>
-                <a className="rh-price-link" href={`sms:+13035240591?&body=${encodeURIComponent("I'm interested in the $1,000 holiday special — 12 months of profile management.")}`}>Ask about the holiday special<ArrowUpRight size={18} aria-hidden="true" /></a>
-              </div>
-            </div>
-          </section>
-          <section id="training" className="rh-training" aria-labelledby="training-title">
-            <div className="rh-training-intro">
-              <p className="rh-eyebrow">Prefer to do it yourself?</p>
-              <h3 id="training-title">Google Business Profile training.</h3>
-              <p>Learn to photograph what you offer and keep your Google profile current using your own phone. I’ll work beside you or a team member, at your business. No photography experience needed.</p>
-              <p className="rh-training-price"><strong>$497</strong> <span>one time</span></p>
-              <p className="rh-training-terms">No photography booking required.<br />No monthly subscription.</p>
-              <a className="rh-price-link" href={trainingInquiry}>Ask Nick about training<ArrowUpRight size={18} aria-hidden="true" /></a>
-            </div>
-            <dl className="rh-training-includes">
-              <div><dt>2 hours at your business</dt><dd>Practice taking photos with your phone, upload them, and create a Google post together. Learn to use AI for post drafts and review replies, then check the wording so it sounds like you.</dd></div>
-              <div><dt>A guide to keep</dt><dd>Screenshots, AI prompts, and a weekly checklist to help you repeat what you’ve learned.</dd></div>
-              <div><dt>A 1-hour follow-up</dt><dd>Review your progress, ask questions, and get help with anything that’s holding you up.</dd></div>
-            </dl>
-          </section>
         </div>
       </section>
 
       <section id="about" className="rh-founder rh-pad" aria-labelledby="founder-title">
         <div className="rh-shell rh-founder-grid">
           <figure className="rh-founder-photo"><div className="rh-founder-mask" data-parallax="trigger" data-parallax-start="3" data-parallax-end="-3" data-parallax-disable="mobileLandscape"><div data-parallax="target"><Image src="/media/restaurant-home/nick.webp" alt="Nick Molina, founder and photographer at LocalFirst" width={900} height={1350} sizes="(max-width: 767px) 90vw, 40vw" /></div></div><figcaption>Nick Molina <span>Your photographer. Your point of contact.</span></figcaption></figure>
-          <div className="rh-founder-copy" data-rh-reveal><p className="rh-eyebrow">The person behind the camera</p><h2 id="founder-title">I’m Nick.<br /><em>I’ll see you there.</em></h2><p className="rh-founder-lead">I’m local, I show up in person, and I do the shooting myself.</p><p>You put real work into what you serve. I help people see it before they walk through your door—with photography, video, and a Google profile that reflects your restaurant today.</p><p>I work in Denver and Aurora. Other Front Range visits are available by arrangement.</p><Link href="/about" data-underline-link="">A little more about me <ArrowUpRight size={16} aria-hidden="true" /></Link><div className="rh-credentials"><span>Google Local Guide · Level 7</span><span>BBB A+ Accredited</span><span>Colorado-based</span></div></div>
+          <div className="rh-founder-copy" data-rh-reveal><p className="rh-eyebrow">The person behind the camera</p><h2 id="founder-title">I’m Nick.<br /><em>I’ll see you there.</em></h2><p className="rh-founder-lead">I’m local, I manage your profile myself, and I show up in person for your shoot.</p><p>You take care of your customers. I’ll help you attract more of them, with a Google Business Profile that stays accurate, active and professionally presented for the entire year.</p><p>I work in Denver and Aurora. Other Front Range visits are available by arrangement.</p><Link href="/about" data-underline-link="">A little more about me <ArrowUpRight size={16} aria-hidden="true" /></Link><div className="rh-credentials"><span>Google Local Guide · Level 7</span><span>BBB A+ Accredited</span><span>Colorado-based</span></div></div>
         </div>
       </section>
 
@@ -148,7 +120,7 @@ export default function Home() {
         <div className="rh-shell">
           <header className="rh-section-heading" data-rh-reveal>
             <div><p className="rh-eyebrow">What’s happening</p><h2 id="updates-title">Fresh updates<br /><em>from LocalFirst.</em></h2></div>
-            <p>Photography, local business tips, and ideas for keeping your Google profile current.</p>
+            <p>Local business tips, photography, and ideas for keeping your Google Business Profile current.</p>
           </header>
           <div className="rh-posts-embed" data-lenis-prevent>
             <iframe src={postsEmbedUrl} title="LocalFirst local posts" loading="lazy" id="local-posts-iframe" />
@@ -160,8 +132,8 @@ export default function Home() {
       <section id="faqs" className="rh-faq rh-pad" aria-labelledby="faq-title">
         <div className="rh-shell">
           <header className="rh-section-heading" data-rh-reveal>
-            <div><p className="rh-eyebrow">Before we plan your shoot</p><h2 id="faq-title">A few questions?<br /><em>Start here.</em></h2></div>
-            <p>Find answers about photography, video, and Google Business Profile services. Still have a question? <a href={textNick} data-underline-link="">Ask Nick.</a></p>
+            <div><p className="rh-eyebrow">Before we get started</p><h2 id="faq-title">A few questions?<br /><em>Start here.</em></h2></div>
+            <p>Find answers about Google Business Profile management, photography, and video. Still have a question? <a href={textNick} data-underline-link="">Ask Nick.</a></p>
           </header>
           <div className="rh-faq-embed" data-lenis-prevent>
             <iframe src={faqEmbedUrl} title="LocalFirst frequently asked questions" loading="lazy" id="ai-seo-iframe" />
@@ -170,7 +142,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="rh-close rh-pad" aria-labelledby="close-title"><div className="rh-shell" data-rh-reveal><p className="rh-eyebrow">Give your next customer a reason to choose you.</p><h2 id="close-title">Your food deserves<br /><em>photos that do it justice.</em></h2><p>Tell me about your dishes, drinks, and what you want to showcase. We’ll plan an on-site photo shoot, with images ready for your Google profile, website, and social media.</p><BubbleButton href={textNick}>{photographyInquiryLabel}</BubbleButton><a className="rh-close-phone" href="tel:+13035240591" data-underline-link="">Or call 303-524-0591</a></div></section>
+      <section className="rh-close rh-pad" aria-labelledby="close-title"><div className="rh-shell" data-rh-reveal><p className="rh-eyebrow">The intent already exists. The customers are ready to spend.</p><h2 id="close-title">Give them a reason<br /><em>to choose you.</em></h2><p>One year of complete Google Business Profile management for $1,000, with a professional half-day photography and video shoot — a $1,500 value — included at no additional cost. Call or text Nicholas Molina.</p><BubbleButton href={textNick}>{photographyInquiryLabel}</BubbleButton><a className="rh-close-phone" href="tel:+13035240591" data-underline-link="">Or call 303-524-0591</a></div></section>
     </main>
 
     <SubpageFooter />
