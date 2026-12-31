@@ -11,13 +11,13 @@ export const seoPages = {
   "/google-business-profile-visual-refresh": {
     title: "What’s Included: Google Business Profile Management, Denver",
     description:
-      "See what a year of Google Business Profile management includes: optimization, weekly Google posts, review replies, and a half-day photo and video shoot.",
+      "A year of Google Business Profile management includes optimization, weekly posts, review replies, a half-day photo and video shoot and a 360° Street View tour.",
     type: "WebPage",
   },
   "/": {
     title: "Google Business Profile Management Denver | LocalFirst",
     description:
-      "One year of complete Google Business Profile management for $1,000. A half-day photography and video shoot, a $1,500 value, is included at no additional cost.",
+      "One year of Google Business Profile management for $1,000. A half-day photo and video shoot, a $1,500 value, and a 360° Google Street View tour are included.",
     type: "WebPage",
   },
   "/about": {
@@ -29,7 +29,7 @@ export const seoPages = {
   "/contact": {
     title: "Contact LocalFirst | Google Business Profile Management",
     description:
-      "Call or text Nicholas about a year of Google Business Profile management in Denver and Aurora, with a half-day professional photo and video shoot included.",
+      "Call or text Nicholas about a year of Google Business Profile management in Denver and Aurora. A half-day photo and video shoot and a 360° tour are included.",
     type: "ContactPage",
   },
   "/first-impressions": {
@@ -101,7 +101,7 @@ export const businessSchema = {
       telephone: "+1-303-524-0591",
       email: "nick.molina@icloud.com",
       founder: { "@type": "Person", name: "Nicholas Molina" },
-      description: "LocalFirst manages Google Business Profiles for Colorado businesses: profile optimization, ongoing management, review replies, weekly Google posts, and a professional half-day photography and video shoot.",
+      description: "LocalFirst manages Google Business Profiles for Colorado businesses: profile optimization, ongoing management, review replies, weekly Google posts, a professional half-day photography and video shoot, and a 360° Google Street View interior tour.",
       currenciesAccepted: "USD",
       paymentAccepted: "Cash, Credit Card",
       address: {
@@ -190,7 +190,7 @@ export function pageSchema(path: SeoPath) {
           price: "1000",
           priceCurrency: "USD",
           url,
-          description: "12 months of complete Google Business Profile management. A professional half-day photography and video shoot, a $1,500 value, is included at no additional cost.",
+          description: "12 months of complete Google Business Profile management. A professional half-day photography and video shoot, a $1,500 value, and a 360° Google Street View tour of your interior are both included at no additional cost.",
         },
       },
       breadcrumb: {

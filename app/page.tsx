@@ -15,7 +15,7 @@ const textNick = photographyInquiry;
 const postsEmbedUrl = "https://www.localmarketingmanager.com/api/local-posts/localfirst-local-posts-widget?objectFit=cover";
 // Hidden 2026-12-31: the Local Marketing Manager posts widget reports "no longer active". Set to true once it is reactivated.
 const showUpdates = false;
-const offerInquiry = `sms:+13035240591?&body=${encodeURIComponent("Hi Nick, I'm interested in the year of Google Business Profile management for $1,000, with the half-day photography and video shoot included.")}`;
+const offerInquiry = `sms:+13035240591?&body=${encodeURIComponent("Hi Nick, I'm interested in the year of Google Business Profile management for $1,000, with the half-day photography and video shoot and 360 Street View tour included.")}`;
 const included = [
   { name: "Complete Profile Optimization", items: ["Complete and optimize your business profile", "Business information and descriptions", "Service listings and descriptions", "Menu listings and descriptions", "Website and booking links", "Booking information"] },
   { name: "Ongoing Profile Management", items: ["Monthly profile maintenance and updates", "Business hours management", "Holiday and special business hours", "Keep business information accurate and current"] },
@@ -67,7 +67,7 @@ export default function Home() {
 
       <section className="rh-gallery rh-pad" aria-labelledby="gallery-title">
         <div className="rh-shell">
-          <header className="rh-section-heading" data-rh-reveal><div><p className="rh-eyebrow">$1,500 value · Included at no additional cost</p><h2 id="gallery-title">Your business deserves<br /><em>to stand out.</em></h2></div><p>I’m including a professional half-day photography and video shoot to showcase your business, products, services and the details that make you unique. Give customers confidence and compelling reasons to choose you. <strong>A $1,500 value, included at no additional cost.</strong></p></header>
+          <header className="rh-section-heading" data-rh-reveal><div><p className="rh-eyebrow">$1,500 value · Included at no additional cost</p><h2 id="gallery-title">Your business deserves<br /><em>to stand out.</em></h2></div><p>I’m including a professional half-day photography and video shoot, a $1,500 value, to showcase your business, products, services and the details that make you unique. I’ll also create a 360° Google Street View tour of your interior, so customers can step inside before they visit. <strong>Both are included at no additional cost.</strong></p></header>
           <div className="rh-photo-grid">
             <figure className="rh-photo rh-photo--wide"><div className="rh-photo-mask" data-parallax="trigger" data-parallax-start="4" data-parallax-end="-4" data-parallax-disable="mobileLandscape"><div className="rh-photo-inner" data-parallax="target"><FoodPhoto name="burger" alt="Toasted burger with golden onion rings on red-and-white checkered paper" /></div></div><figcaption><span>The favorites</span><span>Worth coming back for</span></figcaption></figure>
             <figure className="rh-photo rh-photo--tall"><div className="rh-photo-mask" data-parallax="trigger" data-parallax-start="-4" data-parallax-end="4" data-parallax-disable="mobileLandscape"><div className="rh-photo-inner" data-parallax="target"><FoodPhoto name="steak" alt="Grilled steak with guacamole, lime, and fresh garnishes" position="50% 65%" /></div></div><figcaption><span>The details</span><span>Up close. On location.</span></figcaption></figure>
@@ -83,12 +83,12 @@ export default function Home() {
           <div className="rh-steps">{[
             ["01", "Accurate.", "I complete and optimize your business profile, then keep your business information, hours, and holiday and special hours accurate and current every month."],
             ["02", "Active.", "2–5 Google posts every week with announcements, promotions, special offers and upcoming events. I monitor your reviews and professionally respond within 48 hours."],
-            ["03", "Professionally presented.", "A professional half-day photography and video shoot of your business, products and services. A $1,500 value, included at no additional cost."],
+            ["03", "Professionally presented.", "A professional half-day photography and video shoot of your business, products and services, a $1,500 value, plus a 360° Google Street View tour of your interior. Both are included at no additional cost."],
           ].map(([number, title, copy]) => <article key={number} data-rh-reveal><span className="rh-step-number">{number}</span><h3>{title}</h3><p>{copy}</p></article>)}</div>
         </div>
       </section>
 
-      <ImageZoom id="signature" name="shrimp" alt="Close-up of seasoned shrimp over a colorful restaurant dish" eyebrow="$1,500 value · Included at no additional cost" title={<>A professional half-day<br /><em>photography and video shoot.</em></>} after={<>You take care of your customers.<br />I’ll help you attract more of them.</>} copy="Included with your year of management at no additional cost. I showcase your business, products, services and the details that make you unique." dark />
+      <ImageZoom id="signature" name="shrimp" alt="Close-up of seasoned shrimp over a colorful restaurant dish" eyebrow="$1,500 value · Included at no additional cost" title={<>A professional half-day<br /><em>photography and video shoot.</em></>} after={<>You take care of your customers.<br />I’ll help you attract more of them.</>} copy="Included with your year of management at no additional cost, along with a 360° Google Street View tour of your interior. I showcase your business, products, services and the details that make you unique." dark />
 
       <section id="pricing" className="rh-pricing rh-pad" aria-labelledby="pricing-title">
         <div className="rh-shell"><header className="rh-section-heading" data-rh-reveal><div><p className="rh-eyebrow">One year. Complete management. One affordable price.</p><h2 id="pricing-title">$1,000 for<br /><em>the entire year.</em></h2></div><p>Equivalent to just $83.33 per month. A professional half-day photography and video shoot, a $1,500 value, and a 360° Google Street View tour of your interior are both included at no additional cost.</p></header>
@@ -143,7 +143,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="rh-close rh-pad" aria-labelledby="close-title"><div className="rh-shell" data-rh-reveal><p className="rh-eyebrow">The intent already exists. The customers are ready to spend.</p><h2 id="close-title">Give them a reason<br /><em>to choose you.</em></h2><p>One year of complete Google Business Profile management for $1,000, with a professional half-day photography and video shoot — a $1,500 value — included at no additional cost. Call or text Nicholas Molina.</p><BubbleButton href={textNick}>{photographyInquiryLabel}</BubbleButton><a className="rh-close-phone" href="tel:+13035240591" data-underline-link="">Or call 303-524-0591</a></div></section>
+      <section className="rh-close rh-pad" aria-labelledby="close-title"><div className="rh-shell" data-rh-reveal><p className="rh-eyebrow">The intent already exists. The customers are ready to spend.</p><h2 id="close-title">Give them a reason<br /><em>to choose you.</em></h2><p>One year of complete Google Business Profile management for $1,000, with a professional half-day photography and video shoot — a $1,500 value — and a 360° Google Street View tour of your interior included at no additional cost. Call or text Nicholas Molina.</p><BubbleButton href={textNick}>{photographyInquiryLabel}</BubbleButton><a className="rh-close-phone" href="tel:+13035240591" data-underline-link="">Or call 303-524-0591</a></div></section>
     </main>
 
     <SubpageFooter />

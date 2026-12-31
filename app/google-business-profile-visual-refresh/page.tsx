@@ -28,7 +28,7 @@ export default function VisualRefreshPage() {
           <div className="lf-sub-shell lf-sub-hero__copy">
             <p className="lf-sub-eyebrow">The solution · Denver &amp; Aurora</p>
             <h1>Google Business Profile management <em>in Denver &amp; Aurora.</em></h1>
-            <p>You run your business. I’ll take care of your Google Business Profile. One year. Complete management. One affordable price. A professional half-day photography and video shoot, a $1,500 value, is included at no additional cost.</p>
+            <p>You run your business. I’ll take care of your Google Business Profile. One year. Complete management. One affordable price. A professional half-day photography and video shoot, a $1,500 value, and a 360° Google Street View tour of your interior are both included at no additional cost.</p>
             <div className="lf-sub-actions">
               <BubbleButton href={photographyInquiry}>{photographyInquiryLabel}</BubbleButton>
               <a className="lf-sub-button" href="tel:+13035240591">Call 303-524-0591</a>
@@ -39,7 +39,7 @@ export default function VisualRefreshPage() {
           <div className="lf-sub-shell lf-refresh-copy" data-rh-reveal>
             <p className="lf-sub-eyebrow">One year. One affordable price.</p>
             <h2 id="pricing-title">$1,000 for the entire year.</h2>
-            <p>Equivalent to just $83.33 per month. A professional half-day photography and video shoot, a $1,500 value, is included at no additional cost.</p>
+            <p>Equivalent to just $83.33 per month. A professional half-day photography and video shoot, a $1,500 value, and a 360° Google Street View tour of your interior are both included at no additional cost.</p>
             <div className="lf-sub-actions"><BubbleButton href="/#pricing">See the offer</BubbleButton><a className="lf-sub-button" href="tel:+13035240591">Call or text Nicholas →</a></div>
           </div>
         </section>
@@ -56,7 +56,7 @@ export default function VisualRefreshPage() {
             </div>
           </div>
         </section>
-        <ImageZoom id="on-location" name="burger" alt="A freshly made burger and onion rings photographed on-site by LocalFirst" eyebrow="$1,500 value · Included at no additional cost" title={<>Your business deserves<br /><em>to stand out.</em></>} after={<>A professional half-day<br />photography and video shoot.</>} copy="I’m including a professional half-day photography and video shoot to showcase your business, products, services and the details that make you unique. Give customers confidence and compelling reasons to choose you." />
+        <ImageZoom id="on-location" name="burger" alt="A freshly made burger and onion rings photographed on-site by LocalFirst" eyebrow="$1,500 value · Included at no additional cost" title={<>Your business deserves<br /><em>to stand out.</em></>} after={<>A professional half-day<br />photography and video shoot.</>} copy="I’m including a professional half-day photography and video shoot to showcase your business, products, services and the details that make you unique. Give customers confidence and compelling reasons to choose you. I’ll also create a 360° Google Street View tour of your interior, so customers can step inside before they visit. Both are included at no additional cost." />
         <section className="lf-refresh-section">
           <div className="lf-sub-shell lf-refresh-copy" data-rh-reveal>
             <p className="lf-sub-eyebrow">Intent. Opportunity. Conversion.</p>
@@ -82,7 +82,7 @@ export default function VisualRefreshPage() {
         <section className="lf-sub-cta">
           <div className="lf-sub-shell" data-rh-reveal>
             <h2>Give them a reason to <em>choose you.</em></h2>
-            <p>You take care of your customers. I’ll help you attract more of them. $1,000 for the entire year, with a professional half-day photography and video shoot included at no additional cost.</p>
+            <p>You take care of your customers. I’ll help you attract more of them. $1,000 for the entire year, with a professional half-day photography and video shoot and a 360° Google Street View tour of your interior included at no additional cost.</p>
             <div className="lf-sub-actions">
               <BubbleButton href={photographyInquiry}>{photographyInquiryLabel}</BubbleButton>
               <Link className="lf-sub-button" href="/#pricing">See pricing →</Link>

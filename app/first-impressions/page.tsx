@@ -63,8 +63,7 @@ export default function FirstImpressionsPage() {
           <div className="lf-sub-shell" data-motion-scene="right">
             <h2>Give customers a reason to <em>choose you.</em></h2>
             <p>
-              One year of complete Google Business Profile management, with a professional
-              half-day photography and video shoot included at no additional cost.
+              One year of complete Google Business Profile management, with a professional half-day photography and video shoot and a 360° Google Street View tour of your interior included at no additional cost.
             </p>
             <div className="lf-sub-actions">
               <BubbleButton href="sms:+13035240591?&body=FIRST">Text Nick about your profile</BubbleButton>

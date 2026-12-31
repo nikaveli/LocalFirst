@@ -27,7 +27,7 @@ const credentials = [
   {
     eyebrow: "Approach",
     title: "On-site, Always",
-    copy: "I manage your profile myself and visit your business for a professional half-day photography and video shoot.",
+    copy: "I manage your profile myself and visit your business for a professional half-day photography and video shoot and a 360° Google Street View tour of your interior.",
   },
 ];
 
@@ -80,8 +80,7 @@ export default function AboutPage() {
               <p className="lf-about-story__promise">Show customers the business that exists today.</p>
               <p>
                 I manage your Google Business Profile for the entire year, and I come
-                directly to your business for a professional half-day photography and video
-                shoot. I showcase your business, products, services and the details that
+                directly to your business for a professional half-day photography and video shoot and a 360° Google Street View tour of your interior. I showcase your business, products, services and the details that
                 make you unique.
               </p>
               <p>
@@ -142,8 +141,7 @@ export default function AboutPage() {
             <h2>Give them a reason <em>to choose you.</em></h2>
             <p>
               You run your business. I’ll take care of your Google Business Profile for
-              the entire year, with a professional half-day photography and video shoot
-              included at no additional cost.
+              the entire year, with a professional half-day photography and video shoot and a 360° Google Street View tour of your interior included at no additional cost.
             </p>
             <div className="lf-sub-actions">
               <BubbleButton href="sms:+13035240591?&body=FIRST">Text Nick about your profile</BubbleButton>

@@ -19,7 +19,7 @@ export default function ContactPage() {
             <p className="lf-sub-eyebrow">Contact</p>
             <h1>Contact LocalFirst <em>in Denver &amp; Aurora.</em></h1>
             <p>
-              Call or text Nick about a year of complete Google Business Profile management, with a professional half-day photography and video shoot included at no additional cost. Website services are also available.
+              Call or text Nick about a year of complete Google Business Profile management, with a professional half-day photography and video shoot and a 360° Google Street View tour of your interior included at no additional cost. Website services are also available.
               Tell me what your business offers and what you want customers to see.
               Prefer email? The form below opens a draft you can review and send.
             </p>

@@ -88,7 +88,7 @@ for (const path of paths) {
   check(meta["twitter:card"] === "summary_large_image" && meta["twitter:title"] === title, `${path}: Twitter card`);
   check(tags(html, "h1").length === 1, `${path}: one server-rendered H1`);
   if (path === "/" || path === "/google-business-profile-visual-refresh") {
-    for (const detail of ["Complete Profile Optimization", "Ongoing Profile Management", "Customer Engagement &amp; Reputation", "Content &amp; Business Promotion", "2–5 Google posts every week", "respond to reviews within 48 hours", "half-day photography and video shoot", "$1,500 value", "included at no additional cost", "$83.33 per month"]) {
+    for (const detail of ["Complete Profile Optimization", "Ongoing Profile Management", "Customer Engagement &amp; Reputation", "Content &amp; Business Promotion", "2–5 Google posts every week", "respond to reviews within 48 hours", "half-day photography and video shoot", "Street View tour", "$1,500 value", "included at no additional cost", "$83.33 per month"]) {
       check(html.includes(detail), `${path}: confirmed offer detail: ${detail}`);
     }
   }

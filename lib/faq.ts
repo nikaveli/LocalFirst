@@ -1,9 +1,10 @@
 // Questions shown on the home page and the What's Included page.
 export const questions = [
   ["Why does my Google Business Profile matter?", "Every day, customers actively search Google for the products and services you offer. Many are ready to spend money. Your photos, videos, reviews and business information shape their first impressions. An outdated or underutilized profile can stand between your business and its next sale."],
-  ["What does the year of management include?", "12 months of complete professional management in four areas: complete profile optimization, ongoing profile management, customer engagement and reputation, and content and business promotion. A professional half-day photography and video shoot is also included."],
+  ["What does the year of management include?", "12 months of complete professional management in four areas: complete profile optimization, ongoing profile management, customer engagement and reputation, and content and business promotion. A professional half-day photography and video shoot and a 360° Google Street View tour of your interior are also included."],
   ["What is the photography and video shoot?", "A professional half-day photography and video shoot to showcase your business, products, services and the details that make you unique. It is a $1,500 value, included at no additional cost."],
-  ["How much does it cost?", "$1,000 for the entire year. That is equivalent to just $83.33 per month, and the half-day photography and video shoot is included at no additional cost."],
+  ["What is the 360° Google Street View tour?", "A 360° tour of the interior of your business on Google Street View, so customers can step inside before they visit. It is included at no additional cost."],
+  ["How much does it cost?", "$1,000 for the entire year. That is equivalent to just $83.33 per month, and the half-day photography and video shoot and the 360° Google Street View tour are both included at no additional cost."],
   ["How often do you post to my profile?", "2–5 Google posts every week: business announcements and updates, promotions and special offers, upcoming events, and posts that showcase your products and services."],
   ["Do you respond to my reviews?", "Yes. I monitor your customer reviews and professionally respond within 48 hours."],
   ["Do you keep my hours and business information current?", "Yes. Monthly profile maintenance covers your business hours, holiday and special business hours, and keeping your business information accurate and current."],
