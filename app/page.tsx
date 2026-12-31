@@ -13,6 +13,8 @@ import { questions } from "@/lib/faq";
 export const metadata = pageMetadata("/");
 const textNick = photographyInquiry;
 const postsEmbedUrl = "https://www.localmarketingmanager.com/api/local-posts/localfirst-local-posts-widget?objectFit=cover";
+// Hidden 2026-12-31: the Local Marketing Manager posts widget reports "no longer active". Set to true once it is reactivated.
+const showUpdates = false;
 const offerInquiry = `sms:+13035240591?&body=${encodeURIComponent("Hi Nick, I'm interested in the year of Google Business Profile management for $1,000, with the half-day photography and video shoot included.")}`;
 const included = [
   { name: "Complete Profile Optimization", items: ["Complete and optimize your business profile", "Business information and descriptions", "Service listings and descriptions", "Menu listings and descriptions", "Website and booking links", "Booking information"] },
@@ -116,7 +118,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="updates" className="rh-updates rh-pad" aria-labelledby="updates-title">
+      {showUpdates && <section id="updates" className="rh-updates rh-pad" aria-labelledby="updates-title">
         <div className="rh-shell">
           <header className="rh-section-heading" data-rh-reveal>
             <div><p className="rh-eyebrow">What’s happening</p><h2 id="updates-title">Fresh updates<br /><em>from LocalFirst.</em></h2></div>
@@ -127,7 +129,7 @@ export default function Home() {
           </div>
           <p className="rh-posts-help">Scroll within the posts to explore more. <a href={postsEmbedUrl} target="_blank" rel="noopener noreferrer" data-underline-link="">Open updates in a new tab <ArrowUpRight size={14} aria-hidden="true" /></a></p>
         </div>
-      </section>
+      </section>}
 
       <section id="faqs" className="rh-faq rh-pad" aria-labelledby="faq-title">
         <div className="rh-shell">
