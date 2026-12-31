@@ -28,7 +28,7 @@ export default function VisualRefreshPage() {
           <div className="lf-sub-shell lf-sub-hero__copy">
             <p className="lf-sub-eyebrow">The solution · Denver &amp; Aurora</p>
             <h1>Google Business Profile management <em>in Denver &amp; Aurora.</em></h1>
-            <p>You run your business. I’ll take care of your Google Business Profile. One year. Complete management. One affordable price. A professional half-day photography and video shoot, a $1,500 value, and a 360° Google Street View tour of your interior are both included at no additional cost.</p>
+            <p>You run your business. I’ll take care of your Google Business Profile. One year. Complete management. One affordable price. My 2027 gift to you: a professional half-day photography and video shoot, a $1,500 value, and a 360° Google Street View tour of your interior, both included at no additional cost.</p>
             <div className="lf-sub-actions">
               <BubbleButton href={photographyInquiry}>{photographyInquiryLabel}</BubbleButton>
               <a className="lf-sub-button" href="tel:+13035240591">Call 303-524-0591</a>
@@ -39,7 +39,7 @@ export default function VisualRefreshPage() {
           <div className="lf-sub-shell lf-refresh-copy" data-rh-reveal>
             <p className="lf-sub-eyebrow">One year. One affordable price.</p>
             <h2 id="pricing-title">$1,000 for the entire year.</h2>
-            <p>Equivalent to just $83.33 per month. A professional half-day photography and video shoot, a $1,500 value, and a 360° Google Street View tour of your interior are both included at no additional cost.</p>
+            <p>Equivalent to just $83.33 per month. My 2027 gift to you: a professional half-day photography and video shoot, a $1,500 value, and a 360° Google Street View tour of your interior, both included at no additional cost.</p>
             <div className="lf-sub-actions"><BubbleButton href="/#pricing">See the offer</BubbleButton><a className="lf-sub-button" href="tel:+13035240591">Call or text Nicholas →</a></div>
           </div>
         </section>
