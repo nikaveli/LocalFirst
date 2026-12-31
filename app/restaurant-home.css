@@ -199,6 +199,12 @@
 /* Match the light-mode embedded document; a dark/light color-scheme mismatch
    makes browsers paint an opaque canvas behind otherwise transparent frames. */
 .rh-faq-embed iframe { display: block; width: 100%; height: 100%; border: 0; background: transparent; color-scheme: light; }
+.rh-faq-list { border-top: 3px solid var(--rh-orange); border-bottom: 1px solid var(--rh-ink); }
+.rh-faq-list details { border-bottom: 1px solid rgb(0 0 0 / 14%); padding: 1.15rem 0; }
+.rh-faq-list details:last-child { border-bottom: 0; }
+.rh-faq-list summary { cursor: pointer; font-size: 1.1rem; font-weight: 650; line-height: 1.45; padding: .3rem 0; }
+.rh-faq-list summary:focus-visible { outline: 2px solid var(--rh-ink); outline-offset: 5px; }
+.restaurant-home .rh-faq-list details p { margin: .8rem 0 .3rem; max-width: 70ch; color: var(--rh-ink); }
 .restaurant-home .rh-faq-help { margin-top: 1.25rem; font-size: .8rem; color: var(--rh-ink); }
 .rh-faq-help a { display: inline-flex; align-items: center; gap: .3rem; }
 .rh-faq a:focus-visible, .rh-faq-embed iframe:focus-visible { outline: 2px solid var(--rh-ink); outline-offset: 5px; }

@@ -8,11 +8,11 @@ import { BubbleButton, FoodPhoto, ImageZoom } from "@/components/RestaurantVisua
 import JsonLd from "@/components/JsonLd";
 import { pageMetadata, pageSchema } from "@/lib/seo";
 import { photographyInquiry, photographyInquiryLabel } from "@/lib/photography-inquiry";
+import { questions } from "@/lib/faq";
 
 export const metadata = pageMetadata("/");
 const textNick = photographyInquiry;
 const postsEmbedUrl = "https://www.localmarketingmanager.com/api/local-posts/localfirst-local-posts-widget?objectFit=cover";
-const faqEmbedUrl = "https://www.localmarketingmanager.com/api/questions/localfirst-frequently-asked-questions?textColor=%23000000&backgroundColor=%23ffffff&showTitle=true&borderRadius=13px&visibility=showOnlyFirstExpanded&isTransparentBackgroundApplied=true";
 const offerInquiry = `sms:+13035240591?&body=${encodeURIComponent("Hi Nick, I'm interested in the year of Google Business Profile management for $1,000, with the half-day photography and video shoot included.")}`;
 const included = [
   { name: "Complete Profile Optimization", items: ["Complete and optimize your business profile", "Business information and descriptions", "Service listings and descriptions", "Menu listings and descriptions", "Website and booking links", "Booking information"] },
@@ -135,10 +135,9 @@ export default function Home() {
             <div><p className="rh-eyebrow">Before we get started</p><h2 id="faq-title">A few questions?<br /><em>Start here.</em></h2></div>
             <p>Find answers about Google Business Profile management, photography, and video. Still have a question? <a href={textNick} data-underline-link="">Ask Nick.</a></p>
           </header>
-          <div className="rh-faq-embed" data-lenis-prevent>
-            <iframe src={faqEmbedUrl} title="LocalFirst frequently asked questions" loading="lazy" id="ai-seo-iframe" />
+          <div className="rh-faq-list" data-rh-reveal>
+            {questions.map(([question, answer], i) => <details key={question} open={i === 0}><summary>{question}</summary><p>{answer}</p></details>)}
           </div>
-          <p className="rh-faq-help">Scroll within the questions to see more. <a href={faqEmbedUrl} target="_blank" rel="noopener noreferrer" data-underline-link="">Open all FAQs in a new tab <ArrowUpRight size={14} aria-hidden="true" /></a></p>
         </div>
       </section>
 

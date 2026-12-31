@@ -131,9 +131,8 @@ for (const path of paths) {
   }
   check(tags(html, "a").filter((a) => /#pricing$/.test(a.href || "")).every((a) => a.href === "/#pricing"), `${path}: all pricing links use homepage`);
   if (path === "/") {
-    const faqFrame = tags(html, "iframe").filter(f => f.id === "ai-seo-iframe");
-    check(faqFrame.length === 1 && faqFrame[0].loading === "lazy" && Boolean(faqFrame[0].title), "Home: one accessible lazy-loaded FAQ embed");
-    check(new URL(faqFrame[0].src).pathname === "/api/questions/localfirst-frequently-asked-questions", "Home: supplied FAQ source");
+    check(!tags(html, "iframe").some(f => f.id === "ai-seo-iframe"), "Home: FAQ is written into the page, not embedded");
+    check((html.match(/<details/g) || []).length >= 8 && html.includes("How much does it cost?"), "Home: FAQ questions visible in the page");
     check(html.indexOf('id="faqs"') < html.indexOf('class="rh-close rh-pad"'), "Home: FAQs before final contact CTA");
     check(html.includes("$1,000") && html.includes("for the entire year"), "Home: single yearly price visible");
     check(!/\$(?:99|199|255|299|497|525|755)\b/.test(html.replace(/<script[\s\S]*?<\/script>/g, "")), "Home: no retired prices");
