@@ -112,7 +112,7 @@ for (const path of paths) {
   check(schemas.length === (path === "/google-business-profile-resources" ? 3 : 2), `${path}: valid JSON-LD documents`);
   const entities = schemas.flatMap((s) => s["@graph"] || [s]);
   const business = entities.filter((e) => e["@id"] === `${origin}/#organization`);
-  check(business.length === 1 && business[0]["@type"] === "ProfessionalService" && business[0].telephone === "+1-303-524-0591" && business[0].email === "nick.molina@icloud.com", `${path}: one accurate business entity`);
+  check(business.length === 1 && business[0]["@type"] === "ProfessionalService" && business[0].telephone === "+1-303-524-0591" && business[0].email === "nick@localfirstonline.com", `${path}: one accurate business entity`);
   check(business[0].address?.streetAddress === "2590 Welton St Ste 200" && business[0].areaServed.length === 7, `${path}: owner-supplied address and service areas`);
   check(business[0].openingHoursSpecification[0].dayOfWeek.join(",") === "Monday,Tuesday,Wednesday,Thursday,Friday", `${path}: valid weekday names`);
   const head = html.match(/<head>([\s\S]*?)<\/head>/)?.[1] || "";

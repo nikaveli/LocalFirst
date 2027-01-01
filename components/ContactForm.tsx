@@ -36,7 +36,7 @@ export default function ContactForm() {
     ].join("\n");
 
     setStatus("Your email draft is ready. Send it from your email app to finish.");
-    window.location.href = `mailto:nick.molina@icloud.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:nick@localfirstonline.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   };
 
   return (

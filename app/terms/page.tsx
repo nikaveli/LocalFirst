@@ -109,7 +109,7 @@ export default function TermsPage() {
             <p>
               Nicholas Molina, LocalFirst &middot; 2590 Welton St Ste 200, Denver, CO 80205
               <br />
-              <a href="mailto:nick.molina@icloud.com">nick.molina@icloud.com</a> &middot;{" "}
+              <a href="mailto:nick@localfirstonline.com">nick@localfirstonline.com</a> &middot;{" "}
               <a href="tel:+13035240591">303-524-0591</a>
             </p>
             <p>

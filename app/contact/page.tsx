@@ -40,7 +40,7 @@ export default function ContactPage() {
               </div>
               <div>
                 <p className="lf-sub-eyebrow">Email</p>
-                <a className="lf-contact-details__email" href="mailto:nick.molina@icloud.com">nick.molina@icloud.com</a>
+                <a className="lf-contact-details__email" href="mailto:nick@localfirstonline.com">nick@localfirstonline.com</a>
               </div>
               <div>
                 <p className="lf-sub-eyebrow">Service area</p>

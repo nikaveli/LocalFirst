@@ -99,7 +99,7 @@ export const businessSchema = {
       logo: `${siteUrl}/media/localfirst-logo-web.webp`,
       image: `${siteUrl}/media/localfirst-poster.jpg`,
       telephone: "+1-303-524-0591",
-      email: "nick.molina@icloud.com",
+      email: "nick@localfirstonline.com",
       founder: { "@type": "Person", name: "Nicholas Molina" },
       description: "LocalFirst manages Google Business Profiles for Colorado businesses: profile optimization, ongoing management, review replies, weekly Google posts, a professional half-day photography and video shoot, and a 360° Google Street View interior tour.",
       currenciesAccepted: "USD",
