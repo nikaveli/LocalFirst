@@ -56,7 +56,7 @@ export default function VisualRefreshPage() {
             </div>
           </div>
         </section>
-        <ImageZoom id="on-location" name="burger" alt="A freshly made burger and onion rings photographed on-site by LocalFirst" eyebrow="$1,500 value · Included at no additional cost" title={<>Your business deserves<br /><em>to stand out.</em></>} after={<>A professional half-day<br />photography and video shoot.</>} copy="I’m including a professional half-day photography and video shoot to showcase your business, products, services and the details that make you unique. Give customers confidence and compelling reasons to choose you. I’ll also create a 360° Google Street View tour of your interior, so customers can step inside before they visit. Both are included at no additional cost." />
+        <ImageZoom id="on-location" name="burger" alt="A freshly made burger and onion rings photographed on-site by LocalFirst" eyebrow="$1,500 value · Included at no additional cost" title={<>Your business deserves<br /><em>to stand out.</em></>} after={<>A professional half-day<br />photography and video shoot.</>} copy="A profile only stays active when fresh photos and video go up every week. That’s why I’m including a professional half-day photography and video shoot. It gives me real photos and video of your business, products, services and the details that make you unique to post week after week. I’ll also create a 360° Google Street View tour of your interior, so customers can step inside before they visit. Both are included at no additional cost." />
         <section className="lf-refresh-section">
           <div className="lf-sub-shell lf-refresh-copy" data-rh-reveal>
             <p className="lf-sub-eyebrow">Intent. Opportunity. Conversion.</p>
